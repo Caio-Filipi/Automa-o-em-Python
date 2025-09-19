@@ -1,0 +1,1 @@
+Esse projeto automatiza o cadastro de produtos em sistemas web a partir de uma base de dados qualquer, simulando a digitação e navegação do usuário no navegador. Ideal para tarefas repetitivas e que consomem muito tempo.
